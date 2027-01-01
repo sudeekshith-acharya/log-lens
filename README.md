@@ -1,5 +1,7 @@
 # log-lens
 
+![tests](https://img.shields.io/github/actions/workflow/status/sudeekshith-acharya/log-lens/tests.yml?branch=main&label=tests)
+
 A small command line tool that reads a web server access log and tells you what is in it: how much traffic, who sent it, which pages people asked for, and which addresses are probing for things that do not exist.
 
 I wrote it because reading a raw `access.log` by eye is useless past a hundred lines, and every tutorial on log analysis starts with a paid platform or a 200-line script. This is one file, no dependencies, and it answers the questions you actually ask first.
